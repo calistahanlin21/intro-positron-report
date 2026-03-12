@@ -1,0 +1,206 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Calista Gozali"
+date: '`r format(Sys.time())`'
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+    theme: cosmo
+editor: visual
+execute: 
+  echo: false
+  warning: false
+  message: false
+  freeze: auto
+---
+
+# Introduction
+
+This reflection discusses what I learned in the **W07 Introduction to Positron module**.  
+During this module, I installed Positron, explored its features, and learned how artificial intelligence tools can assist with programming and data analysis. The purpose of this report is to reflect on my experience using Positron and evaluate its benefits compared with RStudio.
+
+> Positron is a modern development environment created by Posit that supports multiple languages and integrates artificial intelligence tools to improve productivity.
+
+---
+
+# Download and Install Positron
+
+## Prompt
+**Download and Install Positron. As you watch the videos in Step 1 and Step 3, follow the activities in the video and be familiar with Positron.**
+
+## Response
+
+I downloaded and installed **Positron** by following the instructions in the course videos. After installing the software, I created a project folder and opened it in Positron. The interface is similar to RStudio, which made it easier to navigate the environment.
+
+Some of the steps I practiced included:
+
+- Creating a new project folder  
+- Opening the folder as a project in Positron  
+- Creating a Quarto Markdown file (.qmd)  
+- Running simple code  
+- Rendering a report to HTML  
+
+These steps helped me become familiar with the layout of Positron and understand how to manage projects and files efficiently.
+
+::: {.callout-note}
+Learning how to organize projects and files is important because it helps maintain clean and reproducible workflows.
+:::
+
+---
+
+# What I Like About Positron Compared with RStudio
+
+## Prompt
+**Based on what you learned from Step 1 and Step 3, what do you like about Positron compared with RStudio?**
+
+## Response
+
+After exploring Positron, I noticed several advantages compared with RStudio.
+
+### Key Advantages
+
+1. **Modern Interface**  
+   Positron has a cleaner and more modern interface, which makes it easier to navigate between files, terminals, and tools.
+
+2. **Better AI Integration**  
+   Positron integrates AI tools directly into the environment, which can help with writing code, debugging, and generating suggestions.
+
+3. **Multi-language Support**  
+   Unlike RStudio, which mainly focuses on R, Positron supports multiple programming languages such as Python and JavaScript.
+
+4. **Improved Development Workflow**  
+   Positron feels more similar to modern development tools like Visual Studio Code.
+
+::: {.callout-tip}
+Because Positron supports multiple languages and AI tools, it can be more flexible for data science projects.
+:::
+
+---
+
+# Using AI Inside Positron
+
+## Prompt
+**In Step 4, the video demonstrates how you can use AI. Describe the various ways you can use AI inside Positron. Some are free while others are not.**
+
+## Response
+
+AI tools inside Positron can assist users in many ways. These tools help increase productivity and reduce errors when writing code.
+
+### Ways AI Can Be Used
+
+- **Code Completion**  
+  AI suggests the next lines of code automatically.
+
+- **Debugging Assistance**  
+  AI can help identify errors and suggest corrections.
+
+- **Code Explanation**  
+  AI tools can explain what certain code blocks do.
+
+- **Generating Code**  
+  AI can generate functions or scripts based on prompts.
+
+- **Documentation Help**  
+  AI can help create comments and documentation for code.
+
+These features help both beginner and advanced programmers work more efficiently.
+
+---
+
+# AI Tools I Installed
+
+## Prompt
+**Which AI tools have you installed or set up? Which AI tools did you find beneficial for you?**
+
+## Response
+
+The AI tool I installed and tested was **GitHub Copilot**.
+
+GitHub Copilot provides intelligent code suggestions while writing code. It can automatically generate code snippets, which saves time and helps improve productivity.
+
+### Benefits of GitHub Copilot
+
+| Feature | Benefit |
+|------|------|
+| Code suggestions | Speeds up coding |
+| Auto-completion | Reduces typing |
+| Error detection | Helps prevent mistakes |
+| Learning tool | Helps understand coding patterns |
+
+I found GitHub Copilot beneficial because it can quickly generate code suggestions that I might not immediately think of.
+
+---
+
+# GitHub Copilot Education Program
+
+## Prompt
+**Apply for it and take a screenshot showing you were accepted into the education program.**
+
+## Response
+
+I applied for the **GitHub Education Program**, which allows students to access GitHub Copilot for free.
+
+After applying and verifying my student status, I received confirmation that my education account was approved.
+
+*(Insert screenshot of GitHub Education approval here.)*
+
+---
+
+# Reflection on Using GitHub Copilot
+
+## Prompt
+**Play with it and do you find it helpful or distracting? Please elaborate.**
+
+## Response
+
+After experimenting with GitHub Copilot, I found it **mostly helpful rather than distracting**.
+
+### Helpful Aspects
+
+- It speeds up coding tasks.
+- It suggests useful functions and syntax.
+- It helps beginners learn programming patterns.
+
+### Potential Drawbacks
+
+- Sometimes the suggestions may not be correct.
+- Users still need to review the generated code carefully.
+
+Overall, I believe GitHub Copilot is a powerful tool that can support learning and productivity when used properly.
+
+---
+
+# Publishing to GitHub Pages
+
+## Prompt
+**Publish this report to GitHub Pages and provide a URL to the GitHub Pages for the report.**
+
+## Response
+
+I published this Quarto report using **GitHub Pages**, which allows the HTML report to be hosted as a website.
+
+GitHub Pages is different from a GitHub repository because it provides a public webpage for viewing rendered files.
+
+The link to my GitHub Pages website is provided below.
+
+
+---
+
+# Conclusion
+
+In conclusion, this module helped me understand how Positron works and how AI tools can enhance programming workflows. Positron provides a modern environment with strong AI integration, making it a powerful alternative to RStudio. Tools like GitHub Copilot can significantly improve productivity and support learning when used responsibly.
+
+---
+
+# References
+
+Posit. (2024). *Introduction to Positron*.  
+GitHub. (2024). *GitHub Copilot documentation*.
+
+---
+
+[^1]: AI coding assistants should always be reviewed to ensure accuracy and correctness.
